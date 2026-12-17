@@ -13,7 +13,7 @@ Please include what you found, how to reproduce it and what it could allow. We w
 
 ## Scope
 
-- The repositories of this organization: n8n nodes, Zapier and Make integrations, MCP server listing, OpenAPI specification.
+- The repositories of this organization: WordPress and WooCommerce plugin, n8n nodes, Zapier and Make integrations, MCP server listing, OpenAPI specification.
 - The QRavate service: `www.qravate.com`, `qravate.page`, the REST API and the MCP server.
 
 Please only test against your own account and your own QR codes, and do not run automated scans that could degrade the service for other users.
